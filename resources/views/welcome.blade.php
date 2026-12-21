@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Beranda - Kost Laravel')
+@section('title', 'Beranda - Nakha Kost')
 
 @section('content')
 @php
@@ -416,7 +416,7 @@
             <div class="col-lg-9 col-xl-8">
                 <span class="home-hero-eyebrow">
                     <i class="bi bi-house-heart" aria-hidden="true"></i>
-                    Kost Laravel
+                    Nakha Kost
                 </span>
                 <h1 class="home-hero-title">Temukan Kamar Kos Nyaman, <span>Tanpa Ribet.</span></h1>
                 <p class="home-hero-subtitle">Cek kamar yang tersedia, bandingkan tipe dan harga, lalu ajukan sewa langsung dari satu tempat.</p>
@@ -437,7 +437,7 @@
     </div>
 </section>
 
-<section class="home-features" aria-label="Keunggulan Kost Laravel">
+<section class="home-features" aria-label="Keunggulan Nakha Kost">
     <div class="row g-3 g-lg-4">
         <div class="col-md-4">
             <div class="home-feature">

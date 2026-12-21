@@ -30,7 +30,7 @@
         <div class="container">
             <a class="navbar-brand fw-bold" href="{{ url('/') }}">
                 <i class="bi bi-house-heart brand-icon" aria-hidden="true"></i>
-                <span>Kost Laravel</span>
+                <span>Nakha Kost</span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -142,9 +142,9 @@
         <div class="container footer-inner d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
             <span class="footer-brand">
                 <i class="bi bi-house-heart" aria-hidden="true"></i>
-                Kost Laravel
+                Nakha Kost
             </span>
-            <small>&copy; {{ date('Y') }} Manajemen Kos-kosan Laravel. Hak Cipta Dilindungi.</small>
+            <small>&copy; {{ date('Y') }} Nakha Kost. Hak Cipta Dilindungi.</small>
         </div>
     </footer>
 
