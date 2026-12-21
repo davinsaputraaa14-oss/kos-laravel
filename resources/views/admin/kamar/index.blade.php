@@ -13,6 +13,7 @@
 
 @if(session('success'))
     <div class="alert alert-success alert-dismissible fade show" role="alert">
+        <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
         {{ session('success') }}
         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
     </div>
@@ -20,6 +21,7 @@
 
 @if(session('error'))
     <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
         {{ session('error') }}
         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
     </div>
@@ -87,20 +89,20 @@
                             <td>Rp {{ number_format($kamar->harga_bulanan, 0, ',', '.') }}</td>
                             <td>
                                 @if($kamar->status == 'tersedia')
-                                    <span class="badge bg-success">Tersedia</span>
+                                    <span class="badge bg-success bg-opacity-10 text-success">Tersedia</span>
                                 @elseif($kamar->status == 'terisi')
-                                    <span class="badge bg-danger">Terisi</span>
+                                    <span class="badge bg-secondary bg-opacity-10 text-secondary">Terisi</span>
                                 @else
-                                    <span class="badge bg-warning text-dark">Perbaikan</span>
+                                    <span class="badge bg-warning bg-opacity-10 text-warning">Perbaikan</span>
                                 @endif
                             </td>
                             <td class="text-end pe-3">
-                                <a href="{{ route('admin.kamar.show', $kamar->id) }}" class="btn btn-sm btn-info text-white">Detail</a>
-                                <a href="{{ route('admin.kamar.edit', $kamar->id) }}" class="btn btn-sm btn-warning">Edit</a>
+                                <a href="{{ route('admin.kamar.show', $kamar->id) }}" class="btn btn-sm btn-outline-primary">Detail</a>
+                                <a href="{{ route('admin.kamar.edit', $kamar->id) }}" class="btn btn-sm btn-outline-secondary">Edit</a>
                                 <form action="{{ route('admin.kamar.destroy', $kamar->id) }}" method="POST" class="d-inline" onsubmit="return confirm('Apakah Anda yakin ingin menghapus kamar ini?');">
                                     @csrf
                                     @method('DELETE')
-                                    <button type="submit" class="btn btn-sm btn-danger">Hapus</button>
+                                    <button type="submit" class="btn btn-sm btn-outline-danger">Hapus</button>
                                 </form>
                             </td>
                         </tr>

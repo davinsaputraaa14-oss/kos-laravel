@@ -82,7 +82,7 @@
     </div>
 
     <div class="d-flex justify-content-between mt-4">
-        <a href="{{ route('admin.pengguna.index') }}" class="btn btn-secondary">Kembali</a>
+        <a href="{{ route('admin.pengguna.index') }}" class="btn btn-outline-secondary">Kembali</a>
         <button type="submit" class="btn btn-primary">{{ $isEdit ? 'Perbarui' : 'Simpan' }}</button>
     </div>
 </form>

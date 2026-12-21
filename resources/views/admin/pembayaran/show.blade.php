@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="mb-3">
-    <a href="{{ route('admin.pembayaran.index') }}" class="btn btn-secondary btn-sm">&larr; Kembali ke Kelola Pembayaran</a>
+    <a href="{{ route('admin.pembayaran.index') }}" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Kelola Pembayaran</a>
 </div>
 
 @php
@@ -72,21 +72,21 @@
                     <div class="d-flex flex-wrap gap-2 justify-content-end">
                         <form action="{{ route('admin.pembayaran.tolak', $pembayaran->id) }}" method="POST" onsubmit="return confirm('Apakah Anda yakin ingin menolak bukti pembayaran ini?');">
                             @csrf
-                            <button type="submit" class="btn btn-danger">Tolak</button>
+                            <button type="submit" class="btn btn-outline-danger">Tolak</button>
                         </form>
                         <form action="{{ route('admin.pembayaran.lunas', $pembayaran->id) }}" method="POST" onsubmit="return confirm('Tandai pembayaran ini sebagai lunas?');">
                             @csrf
-                            <button type="submit" class="btn btn-success">Tandai Lunas</button>
+                            <button type="submit" class="btn btn-primary">Tandai Lunas</button>
                         </form>
                     </div>
                 @endif
             </div>
             <div class="card-footer bg-white py-3">
-                <a href="{{ route('admin.pembayaran.edit', $pembayaran->id) }}" class="btn btn-warning">Edit Pembayaran</a>
+                <a href="{{ route('admin.pembayaran.edit', $pembayaran->id) }}" class="btn btn-outline-primary">Edit Pembayaran</a>
                 <form action="{{ route('admin.pembayaran.destroy', $pembayaran->id) }}" method="POST" class="d-inline" onsubmit="return confirm('Apakah Anda yakin ingin menghapus data pembayaran ini?');">
                     @csrf
                     @method('DELETE')
-                    <button type="submit" class="btn btn-danger">Hapus</button>
+                    <button type="submit" class="btn btn-outline-danger">Hapus</button>
                 </form>
             </div>
         </div>

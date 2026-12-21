@@ -82,12 +82,12 @@
                             <td>@include('partials.status-pembayaran', ['status' => $item->status])</td>
                             <td class="text-end pe-3 text-nowrap">
                                 <div class="d-inline-flex gap-1">
-                                    <a href="{{ route('admin.pembayaran.show', $item->id) }}" class="btn btn-sm btn-info text-white">Detail</a>
-                                    <a href="{{ route('admin.pembayaran.edit', $item->id) }}" class="btn btn-sm btn-warning">Edit</a>
+                                    <a href="{{ route('admin.pembayaran.show', $item->id) }}" class="btn btn-sm btn-outline-primary">Detail</a>
+                                    <a href="{{ route('admin.pembayaran.edit', $item->id) }}" class="btn btn-sm btn-outline-secondary">Edit</a>
                                     <form action="{{ route('admin.pembayaran.destroy', $item->id) }}" method="POST" onsubmit="return confirm('Apakah Anda yakin ingin menghapus data pembayaran ini?');">
                                         @csrf
                                         @method('DELETE')
-                                        <button type="submit" class="btn btn-sm btn-danger">Hapus</button>
+                                        <button type="submit" class="btn btn-sm btn-outline-danger">Hapus</button>
                                     </form>
                                 </div>
                             </td>

@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="mb-3">
-    <a href="{{ route('user.pembayaran.index') }}" class="btn btn-secondary btn-sm">&larr; Kembali ke Pembayaran Saya</a>
+    <a href="{{ route('user.pembayaran.index') }}" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Pembayaran Saya</a>
 </div>
 
 @php

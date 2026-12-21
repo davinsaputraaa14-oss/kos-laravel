@@ -30,7 +30,7 @@
                     </div>
 
                     <div class="d-flex justify-content-between">
-                        <a href="{{ route('admin.tipe-kamar.index') }}" class="btn btn-secondary">Kembali</a>
+                        <a href="{{ route('admin.tipe-kamar.index') }}" class="btn btn-outline-secondary">Kembali</a>
                         <button type="submit" class="btn btn-primary">Simpan</button>
                     </div>
                 </form>

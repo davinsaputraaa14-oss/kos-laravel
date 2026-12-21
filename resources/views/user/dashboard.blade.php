@@ -8,52 +8,70 @@
     <span class="text-muted">Selamat datang, {{ auth()->user()->name }}!</span>
 </div>
 
-<div class="row mb-2">
-    <div class="col-sm-6 col-lg-3 mb-3">
-        <div class="card border-0 shadow-sm bg-primary text-white h-100">
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 mb-4">
+    <div class="col">
+        <div class="card stat-card stat-card--primary shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Total Pengajuan</h2>
-                <p class="display-6 fw-bold mb-0">{{ $stats['total'] }}</p>
+                <div class="stat-content">
+                    <h2 class="stat-label">Total Pengajuan</h2>
+                    <p class="stat-value">{{ $stats['total'] }}</p>
+                </div>
+                <span class="stat-icon"><i class="bi bi-files" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-lg-3 mb-3">
-        <div class="card border-0 shadow-sm bg-warning text-dark h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--accent shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Pending</h2>
-                <p class="display-6 fw-bold mb-0">{{ $stats['pending'] }}</p>
+                <div class="stat-content">
+                    <h2 class="stat-label">Pending</h2>
+                    <p class="stat-value">{{ $stats['pending'] }}</p>
+                </div>
+                <span class="stat-icon"><i class="bi bi-hourglass-split" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-lg-3 mb-3">
-        <div class="card border-0 shadow-sm bg-success text-white h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--success shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Disetujui</h2>
-                <p class="display-6 fw-bold mb-0">{{ $stats['disetujui'] }}</p>
+                <div class="stat-content">
+                    <h2 class="stat-label">Disetujui</h2>
+                    <p class="stat-value">{{ $stats['disetujui'] }}</p>
+                </div>
+                <span class="stat-icon"><i class="bi bi-check2-circle" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-lg-3 mb-3">
-        <div class="card border-0 shadow-sm bg-danger text-white h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--danger shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Ditolak / Dibatalkan</h2>
-                <p class="display-6 fw-bold mb-0">{{ $stats['ditolak'] + $stats['dibatalkan'] }}</p>
+                <div class="stat-content">
+                    <h2 class="stat-label">Ditolak / Dibatalkan</h2>
+                    <p class="stat-value">{{ $stats['ditolak'] + $stats['dibatalkan'] }}</p>
+                </div>
+                <span class="stat-icon"><i class="bi bi-x-circle" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-lg-3 mb-3">
-        <div class="card border-0 shadow-sm bg-secondary text-white h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--muted shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Tagihan Belum Dibayar</h2>
-                <p class="display-6 fw-bold mb-0">{{ $jumlahBelumDibayar }}</p>
+                <div class="stat-content">
+                    <h2 class="stat-label">Tagihan Belum Dibayar</h2>
+                    <p class="stat-value">{{ $jumlahBelumDibayar }}</p>
+                </div>
+                <span class="stat-icon"><i class="bi bi-receipt" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-lg-3 mb-3">
-        <div class="card border-0 shadow-sm bg-info text-dark h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--accent shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Menunggu Verifikasi</h2>
-                <p class="display-6 fw-bold mb-0">{{ $jumlahMenungguVerifikasi }}</p>
+                <div class="stat-content">
+                    <h2 class="stat-label">Menunggu Verifikasi</h2>
+                    <p class="stat-value">{{ $jumlahMenungguVerifikasi }}</p>
+                </div>
+                <span class="stat-icon"><i class="bi bi-clock-history" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
@@ -91,7 +109,7 @@
                                     <td class="text-nowrap">{{ $p->durasi_bulan }} Bulan</td>
                                     <td>@include('partials.status-pengajuan', ['status' => $p->status])</td>
                                     <td class="pe-3">
-                                        <a href="{{ route('user.pengajuan.show', $p->id) }}" class="btn btn-sm btn-info text-white">Detail</a>
+                                        <a href="{{ route('user.pengajuan.show', $p->id) }}" class="btn btn-sm btn-outline-primary">Detail</a>
                                     </td>
                                 </tr>
                             @empty

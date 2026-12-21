@@ -61,23 +61,23 @@
                             <td>{{ $item->no_hp ?: '-' }}</td>
                             <td>
                                 @if($item->role === 'admin')
-                                    <span class="badge bg-primary">Admin</span>
+                                    <span class="badge bg-primary bg-opacity-10 text-primary">Admin</span>
                                 @else
-                                    <span class="badge bg-secondary">User</span>
+                                    <span class="badge bg-secondary bg-opacity-10 text-secondary">User</span>
                                 @endif
                             </td>
                             <td class="text-end pe-3 text-nowrap">
                                 <div class="d-inline-flex gap-1">
-                                    <a href="{{ route('admin.pengguna.show', $item->id) }}" class="btn btn-sm btn-info text-white">Detail</a>
-                                    <a href="{{ route('admin.pengguna.edit', $item->id) }}" class="btn btn-sm btn-warning">Edit</a>
+                                    <a href="{{ route('admin.pengguna.show', $item->id) }}" class="btn btn-sm btn-outline-primary">Detail</a>
+                                    <a href="{{ route('admin.pengguna.edit', $item->id) }}" class="btn btn-sm btn-outline-secondary">Edit</a>
                                     @if($item->id !== Auth::id())
                                         <form action="{{ route('admin.pengguna.destroy', $item->id) }}" method="POST" onsubmit="return confirm('Apakah Anda yakin ingin menghapus pengguna ini?');">
                                             @csrf
                                             @method('DELETE')
-                                            <button type="submit" class="btn btn-sm btn-danger">Hapus</button>
+                                            <button type="submit" class="btn btn-sm btn-outline-danger">Hapus</button>
                                         </form>
                                     @else
-                                        <span class="badge bg-light text-dark border align-self-center">Akun Anda</span>
+                                        <span class="badge bg-secondary bg-opacity-10 text-secondary align-self-center">Akun Anda</span>
                                     @endif
                                 </div>
                             </td>

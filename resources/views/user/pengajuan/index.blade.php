@@ -10,6 +10,7 @@
 
 @if(session('success'))
     <div class="alert alert-success alert-dismissible fade show" role="alert">
+        <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
         {{ session('success') }}
         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
     </div>
@@ -17,6 +18,7 @@
 
 @if(session('error'))
     <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
         {{ session('error') }}
         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
     </div>
@@ -67,22 +69,22 @@
                             <td>Rp {{ number_format($p->kamar->harga_bulanan * $p->durasi_bulan, 0, ',', '.') }}</td>
                             <td>
                                 @if($p->status == 'pending')
-                                    <span class="badge bg-warning text-dark">Pending</span>
+                                    <span class="badge bg-warning bg-opacity-10 text-warning">Pending</span>
                                 @elseif($p->status == 'disetujui')
-                                    <span class="badge bg-success">Disetujui</span>
+                                    <span class="badge bg-success bg-opacity-10 text-success">Disetujui</span>
                                 @elseif($p->status == 'ditolak')
-                                    <span class="badge bg-danger">Ditolak</span>
+                                    <span class="badge bg-danger bg-opacity-10 text-danger">Ditolak</span>
                                 @else
-                                    <span class="badge bg-secondary">Dibatalkan</span>
+                                    <span class="badge bg-secondary bg-opacity-10 text-secondary">Dibatalkan</span>
                                 @endif
                             </td>
                             <td>
                                 <div class="d-flex gap-1">
-                                    <a href="{{ route('user.pengajuan.show', $p->id) }}" class="btn btn-sm btn-info text-white">Detail</a>
+                                    <a href="{{ route('user.pengajuan.show', $p->id) }}" class="btn btn-sm btn-outline-primary">Detail</a>
                                     @if($p->status == 'pending')
                                         <form action="{{ route('user.pengajuan.cancel', $p->id) }}" method="POST" onsubmit="return confirm('Apakah Anda yakin ingin membatalkan pengajuan ini?')">
                                             @csrf
-                                            <button type="submit" class="btn btn-sm btn-danger">Batalkan</button>
+                                            <button type="submit" class="btn btn-sm btn-outline-danger">Batalkan</button>
                                         </form>
                                     @endif
                                 </div>

@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="mb-3">
-    <a href="{{ route('admin.pengajuan.index') }}" class="btn btn-secondary btn-sm">&larr; Kembali ke Daftar Pengajuan</a>
+    <a href="{{ route('admin.pengajuan.index') }}" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Daftar Pengajuan</a>
 </div>
 
 <div class="row g-4">
@@ -67,11 +67,11 @@
                     <div class="d-flex flex-wrap gap-2 justify-content-end">
                         <form action="{{ route('admin.pengajuan.reject', $pengajuan->id) }}" method="POST" onsubmit="return confirm('Apakah Anda yakin ingin menolak pengajuan ini?');">
                             @csrf
-                            <button type="submit" class="btn btn-danger">Tolak</button>
+                            <button type="submit" class="btn btn-outline-danger">Tolak</button>
                         </form>
                         <form action="{{ route('admin.pengajuan.approve', $pengajuan->id) }}" method="POST" onsubmit="return confirm('Setujui pengajuan ini? Kamar akan ditandai terisi dan tagihan bulanan akan dibuat.');">
                             @csrf
-                            <button type="submit" class="btn btn-success">Setujui</button>
+                            <button type="submit" class="btn btn-primary">Setujui</button>
                         </form>
                     </div>
                 @endif

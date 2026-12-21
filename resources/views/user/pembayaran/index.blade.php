@@ -59,7 +59,7 @@
                             <td class="text-nowrap">Rp {{ number_format($item->jumlah, 0, ',', '.') }}</td>
                             <td>@include('partials.status-pembayaran', ['status' => $item->status])</td>
                             <td class="text-end pe-3 text-nowrap">
-                                <a href="{{ route('user.pembayaran.show', $item->id) }}" class="btn btn-sm btn-info text-white">Detail</a>
+                                <a href="{{ route('user.pembayaran.show', $item->id) }}" class="btn btn-sm btn-outline-primary">Detail</a>
                                 @if(in_array($item->status, ['belum_bayar', 'ditolak'], true))
                                     <a href="{{ route('user.pembayaran.show', $item->id) }}#upload-bukti" class="btn btn-sm btn-primary">
                                         {{ $item->status === 'ditolak' ? 'Upload Ulang' : 'Upload Bukti' }}

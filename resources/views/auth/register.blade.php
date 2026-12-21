@@ -66,7 +66,7 @@
                     </div>
 
                     <div class="d-grid">
-                        <button type="submit" class="btn btn-dark">Register</button>
+                        <button type="submit" class="btn btn-primary">Register</button>
                     </div>
                 </form>
 

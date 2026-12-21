@@ -71,7 +71,7 @@
                             <td class="text-nowrap">Rp {{ number_format(($item->kamar->harga_bulanan ?? 0) * $item->durasi_bulan, 0, ',', '.') }}</td>
                             <td>@include('partials.status-pengajuan', ['status' => $item->status])</td>
                             <td class="text-end pe-3 text-nowrap">
-                                <a href="{{ route('admin.pengajuan.show', $item->id) }}" class="btn btn-sm btn-info text-white">Detail</a>
+                                <a href="{{ route('admin.pengajuan.show', $item->id) }}" class="btn btn-sm btn-outline-primary">Detail</a>
                             </td>
                         </tr>
                     @empty

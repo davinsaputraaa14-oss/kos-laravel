@@ -6,12 +6,12 @@
 <div class="row justify-content-center">
     <div class="col-lg-10">
         <div class="card shadow-sm border-0 mb-4">
-            <div class="card-header bg-info text-white d-flex justify-content-between align-items-center">
-                <h5 class="mb-0">Detail Pengguna</h5>
+            <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+                <h5 class="fw-bold mb-0">Detail Pengguna</h5>
                 @if($pengguna->role === 'admin')
-                    <span class="badge bg-primary">Admin</span>
+                    <span class="badge bg-primary bg-opacity-10 text-primary">Admin</span>
                 @else
-                    <span class="badge bg-secondary">User</span>
+                    <span class="badge bg-secondary bg-opacity-10 text-secondary">User</span>
                 @endif
             </div>
             <div class="card-body">
@@ -47,8 +47,8 @@
                 </table>
 
                 <div class="d-flex justify-content-between mt-4">
-                    <a href="{{ route('admin.pengguna.index') }}" class="btn btn-secondary">Kembali</a>
-                    <a href="{{ route('admin.pengguna.edit', $pengguna->id) }}" class="btn btn-warning">Edit</a>
+                    <a href="{{ route('admin.pengguna.index') }}" class="btn btn-outline-secondary">Kembali</a>
+                    <a href="{{ route('admin.pengguna.edit', $pengguna->id) }}" class="btn btn-outline-primary">Edit</a>
                 </div>
             </div>
         </div>
@@ -82,7 +82,7 @@
                                     <td class="text-nowrap">{{ $p->durasi_bulan }} Bulan</td>
                                     <td>@include('partials.status-pengajuan', ['status' => $p->status])</td>
                                     <td class="text-end pe-3">
-                                        <a href="{{ route('admin.pengajuan.show', $p->id) }}" class="btn btn-sm btn-info text-white">Detail</a>
+                                        <a href="{{ route('admin.pengajuan.show', $p->id) }}" class="btn btn-sm btn-outline-primary">Detail</a>
                                     </td>
                                 </tr>
                             @empty

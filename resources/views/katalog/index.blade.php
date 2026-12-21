@@ -61,11 +61,11 @@
                     <div class="d-flex justify-content-between align-items-start mb-2">
                         <h5 class="card-title fw-bold mb-0">Kamar {{ $kamar->nomor_kamar }}</h5>
                         @if($kamar->status == 'tersedia')
-                            <span class="badge bg-success">Tersedia</span>
+                            <span class="badge bg-success bg-opacity-10 text-success">Tersedia</span>
                         @elseif($kamar->status == 'terisi')
-                            <span class="badge bg-danger">Terisi</span>
+                            <span class="badge bg-secondary bg-opacity-10 text-secondary">Terisi</span>
                         @else
-                            <span class="badge bg-warning text-dark">Perbaikan</span>
+                            <span class="badge bg-warning bg-opacity-10 text-warning">Perbaikan</span>
                         @endif
                     </div>
                     <h6 class="text-primary mb-2">{{ $kamar->tipeKamar->nama_tipe }}</h6>

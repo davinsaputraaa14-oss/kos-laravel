@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="mb-3">
-    <a href="{{ route('user.pengajuan.index') }}" class="btn btn-secondary btn-sm">&larr; Kembali ke Daftar Pengajuan</a>
+    <a href="{{ route('user.pengajuan.index') }}" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Daftar Pengajuan</a>
 </div>
 
 <div class="row justify-content-center">
@@ -14,13 +14,13 @@
                 <h4 class="mb-0 fw-bold">Detail Pengajuan Sewa</h4>
                 <div>
                     @if($pengajuan->status == 'pending')
-                        <span class="badge bg-warning text-dark fs-6">Pending</span>
+                        <span class="badge bg-warning bg-opacity-10 text-warning fs-6">Pending</span>
                     @elseif($pengajuan->status == 'disetujui')
-                        <span class="badge bg-success fs-6">Disetujui</span>
+                        <span class="badge bg-success bg-opacity-10 text-success fs-6">Disetujui</span>
                     @elseif($pengajuan->status == 'ditolak')
-                        <span class="badge bg-danger fs-6">Ditolak</span>
+                        <span class="badge bg-danger bg-opacity-10 text-danger fs-6">Ditolak</span>
                     @else
-                        <span class="badge bg-secondary fs-6">Dibatalkan</span>
+                        <span class="badge bg-secondary bg-opacity-10 text-secondary fs-6">Dibatalkan</span>
                     @endif
                 </div>
             </div>
@@ -59,7 +59,7 @@
                     <div class="d-flex justify-content-end">
                         <form action="{{ route('user.pengajuan.cancel', $pengajuan->id) }}" method="POST" onsubmit="return confirm('Apakah Anda yakin ingin membatalkan pengajuan ini?')">
                             @csrf
-                            <button type="submit" class="btn btn-danger">Batalkan Pengajuan</button>
+                            <button type="submit" class="btn btn-outline-danger">Batalkan Pengajuan</button>
                         </form>
                     </div>
                 @endif

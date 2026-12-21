@@ -78,7 +78,7 @@
 
             <div class="col-lg-5">
                 <div class="card shadow-sm border-0 h-100">
-                    <div class="card-header bg-warning text-dark">
+                    <div class="card-header bg-warning bg-opacity-10 text-dark">
                         <h5 class="mb-0">Ganti Password</h5>
                     </div>
                     <div class="card-body">
@@ -109,7 +109,7 @@
                             </div>
 
                             <div class="d-grid">
-                                <button type="submit" class="btn btn-warning">Ubah Password</button>
+                                <button type="submit" class="btn btn-primary">Ubah Password</button>
                             </div>
                         </form>
                     </div>

@@ -6,7 +6,7 @@
 <div class="row justify-content-center">
     <div class="col-md-8">
         <div class="card shadow-sm">
-            <div class="card-header bg-info text-white">
+            <div class="card-header bg-primary text-white">
                 <h5 class="mb-0">Detail Tipe Kamar</h5>
             </div>
             <div class="card-body">
@@ -30,8 +30,8 @@
                 </table>
 
                 <div class="d-flex justify-content-between mt-4">
-                    <a href="{{ route('admin.tipe-kamar.index') }}" class="btn btn-secondary">Kembali</a>
-                    <a href="{{ route('admin.tipe-kamar.edit', $tipeKamar->id) }}" class="btn btn-warning">Edit</a>
+                    <a href="{{ route('admin.tipe-kamar.index') }}" class="btn btn-outline-secondary">Kembali</a>
+                    <a href="{{ route('admin.tipe-kamar.edit', $tipeKamar->id) }}" class="btn btn-outline-primary">Edit</a>
                 </div>
             </div>
         </div>

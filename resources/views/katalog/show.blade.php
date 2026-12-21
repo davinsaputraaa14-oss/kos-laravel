@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="mb-3">
-    <a href="{{ route('katalog.index') }}" class="btn btn-secondary btn-sm">&larr; Kembali ke Daftar Kamar</a>
+    <a href="{{ route('katalog.index') }}" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Daftar Kamar</a>
 </div>
 
 <div class="row">
@@ -26,11 +26,11 @@
                 <div class="d-flex justify-content-between align-items-start mb-3">
                     <h2 class="h4 fw-bold mb-0">Kamar {{ $kamar->nomor_kamar }}</h2>
                     @if($kamar->status == 'tersedia')
-                        <span class="badge bg-success fs-6">Tersedia</span>
+                        <span class="badge bg-success bg-opacity-10 text-success fs-6">Tersedia</span>
                     @elseif($kamar->status == 'terisi')
-                        <span class="badge bg-danger fs-6">Terisi</span>
+                        <span class="badge bg-secondary bg-opacity-10 text-secondary fs-6">Terisi</span>
                     @else
-                        <span class="badge bg-warning text-dark fs-6">Perbaikan</span>
+                        <span class="badge bg-warning bg-opacity-10 text-warning fs-6">Perbaikan</span>
                     @endif
                 </div>
 

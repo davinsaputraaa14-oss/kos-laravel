@@ -6,7 +6,7 @@
 <div class="row justify-content-center">
     <div class="col-md-8">
         <div class="card shadow-sm">
-            <div class="card-header bg-warning text-dark">
+            <div class="card-header bg-warning bg-opacity-10 text-dark">
                 <h5 class="mb-0">Edit Tipe Kamar</h5>
             </div>
             <div class="card-body">
@@ -31,7 +31,7 @@
                     </div>
 
                     <div class="d-flex justify-content-between">
-                        <a href="{{ route('admin.tipe-kamar.index') }}" class="btn btn-secondary">Kembali</a>
+                        <a href="{{ route('admin.tipe-kamar.index') }}" class="btn btn-outline-secondary">Kembali</a>
                         <button type="submit" class="btn btn-primary">Perbarui</button>
                     </div>
                 </form>

@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="mb-3">
-    <a href="{{ route('admin.pembayaran.show', $pembayaran->id) }}" class="btn btn-secondary btn-sm">&larr; Kembali ke Detail Pembayaran</a>
+    <a href="{{ route('admin.pembayaran.show', $pembayaran->id) }}" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Detail Pembayaran</a>
 </div>
 
 <div class="row justify-content-center">

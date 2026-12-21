@@ -4,15 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Manajemen Kos-kosan')</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Bootstrap 5 CSS CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Bootstrap Icons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- App CSS -->
+    <link href="{{ asset('css/app.css') }}" rel="stylesheet">
 </head>
-<body class="bg-light d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100">
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white app-navbar sticky-top">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="{{ url('/') }}">Kost Laravel</a>
+            <a class="navbar-brand fw-bold" href="{{ url('/') }}">
+                <i class="bi bi-house-heart brand-icon" aria-hidden="true"></i>
+                <span>Kost Laravel</span>
+            </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -96,6 +107,7 @@
         <!-- Flash Messages -->
         @if(session('success'))
             <div class="alert alert-success alert-dismissible fade show" role="alert">
+                <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
                 {{ session('success') }}
                 <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
             </div>
@@ -103,6 +115,7 @@
 
         @if(session('error'))
             <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
                 {{ session('error') }}
                 <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
             </div>
@@ -112,8 +125,12 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-white text-center text-muted py-3 border-top mt-auto">
-        <div class="container">
+    <footer class="app-footer mt-auto">
+        <div class="container footer-inner d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <span class="footer-brand">
+                <i class="bi bi-house-heart" aria-hidden="true"></i>
+                Kost Laravel
+            </span>
             <small>&copy; {{ date('Y') }} Manajemen Kos-kosan Laravel. Hak Cipta Dilindungi.</small>
         </div>
     </footer>

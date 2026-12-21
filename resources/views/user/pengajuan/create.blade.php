@@ -6,11 +6,12 @@
 <div class="row justify-content-center">
     <div class="col-md-8">
         <div class="mb-3">
-            <a href="{{ route('katalog.show', $kamar->id) }}" class="btn btn-secondary btn-sm">&larr; Kembali ke Detail Kamar</a>
+            <a href="{{ route('katalog.show', $kamar->id) }}" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Detail Kamar</a>
         </div>
 
         @if(session('error'))
             <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
                 {{ session('error') }}
                 <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
             </div>

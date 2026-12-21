@@ -41,11 +41,11 @@
                             <td class="align-middle">{{ $item->deskripsi ?: '-' }}</td>
                             <td class="align-middle text-nowrap">
                                 <div class="d-flex gap-1">
-                                    <a href="{{ route('admin.tipe-kamar.edit', $item->id) }}" class="btn btn-sm btn-warning">Edit</a>
+                                    <a href="{{ route('admin.tipe-kamar.edit', $item->id) }}" class="btn btn-sm btn-outline-secondary">Edit</a>
                                     <form action="{{ route('admin.tipe-kamar.destroy', $item->id) }}" method="POST" class="d-inline" onsubmit="return confirm('Apakah Anda yakin ingin menghapus tipe kamar ini?');">
                                         @csrf
                                         @method('DELETE')
-                                        <button type="submit" class="btn btn-sm btn-danger">Hapus</button>
+                                        <button type="submit" class="btn btn-sm btn-outline-danger">Hapus</button>
                                     </form>
                                 </div>
                             </td>

@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="mb-3">
-    <a href="{{ route('admin.kamar.index') }}" class="btn btn-secondary btn-sm">&larr; Kembali ke Kelola Kamar</a>
+    <a href="{{ route('admin.kamar.index') }}" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Kelola Kamar</a>
 </div>
 
 <div class="row">
@@ -24,11 +24,11 @@
                 <p class="mb-2">
                     <strong>Status:</strong>
                     @if($kamar->status == 'tersedia')
-                        <span class="badge bg-success">Tersedia</span>
+                        <span class="badge bg-success bg-opacity-10 text-success">Tersedia</span>
                     @elseif($kamar->status == 'terisi')
-                        <span class="badge bg-danger">Terisi</span>
+                        <span class="badge bg-secondary bg-opacity-10 text-secondary">Terisi</span>
                     @else
-                        <span class="badge bg-warning text-dark">Perbaikan</span>
+                        <span class="badge bg-warning bg-opacity-10 text-warning">Perbaikan</span>
                     @endif
                 </p>
                 <hr>
@@ -64,13 +64,13 @@
                                     <td>{{ $pengajuan->durasi_bulan }} bulan</td>
                                     <td>
                                         @if($pengajuan->status == 'pending')
-                                            <span class="badge bg-warning text-dark">Pending</span>
+                                            <span class="badge bg-warning bg-opacity-10 text-warning">Pending</span>
                                         @elseif($pengajuan->status == 'disetujui')
-                                            <span class="badge bg-success">Disetujui</span>
+                                            <span class="badge bg-success bg-opacity-10 text-success">Disetujui</span>
                                         @elseif($pengajuan->status == 'ditolak')
-                                            <span class="badge bg-danger">Ditolak</span>
+                                            <span class="badge bg-danger bg-opacity-10 text-danger">Ditolak</span>
                                         @else
-                                            <span class="badge bg-secondary">Dibatalkan</span>
+                                            <span class="badge bg-secondary bg-opacity-10 text-secondary">Dibatalkan</span>
                                         @endif
                                     </td>
                                 </tr>

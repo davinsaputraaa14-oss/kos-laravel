@@ -11,80 +11,101 @@
     <a href="{{ route('admin.pengajuan.index') }}" class="btn btn-outline-primary">Lihat Pengajuan</a>
 </div>
 
-<div class="row g-3 mb-3">
-    <div class="col-sm-6 col-xl-3">
-        <div class="card border-0 shadow-sm bg-success text-white h-100">
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 mb-4">
+    <div class="col">
+        <div class="card stat-card stat-card--success shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Kamar Tersedia</h2>
-                <p class="display-6 fw-bold mb-2">{{ $kamarPerStatus['tersedia'] }}</p>
-                <a href="{{ route('admin.kamar.index', ['status' => 'tersedia']) }}" class="btn btn-sm btn-light">Lihat Kamar</a>
+                <div class="stat-content">
+                    <h2 class="stat-label">Kamar Tersedia</h2>
+                    <p class="stat-value">{{ $kamarPerStatus['tersedia'] }}</p>
+                    <a href="{{ route('admin.kamar.index', ['status' => 'tersedia']) }}" class="btn btn-sm btn-outline-secondary stat-action">Lihat Kamar</a>
+                </div>
+                <span class="stat-icon"><i class="bi bi-door-open" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-xl-3">
-        <div class="card border-0 shadow-sm bg-primary text-white h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--primary shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Kamar Terisi</h2>
-                <p class="display-6 fw-bold mb-2">{{ $kamarPerStatus['terisi'] }}</p>
-                <a href="{{ route('admin.kamar.index', ['status' => 'terisi']) }}" class="btn btn-sm btn-light">Lihat Kamar</a>
+                <div class="stat-content">
+                    <h2 class="stat-label">Kamar Terisi</h2>
+                    <p class="stat-value">{{ $kamarPerStatus['terisi'] }}</p>
+                    <a href="{{ route('admin.kamar.index', ['status' => 'terisi']) }}" class="btn btn-sm btn-outline-secondary stat-action">Lihat Kamar</a>
+                </div>
+                <span class="stat-icon"><i class="bi bi-person-check" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-xl-3">
-        <div class="card border-0 shadow-sm bg-warning text-dark h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--accent shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Kamar Perbaikan</h2>
-                <p class="display-6 fw-bold mb-2">{{ $kamarPerStatus['perbaikan'] }}</p>
-                <a href="{{ route('admin.kamar.index', ['status' => 'perbaikan']) }}" class="btn btn-sm btn-dark">Lihat Kamar</a>
+                <div class="stat-content">
+                    <h2 class="stat-label">Kamar Perbaikan</h2>
+                    <p class="stat-value">{{ $kamarPerStatus['perbaikan'] }}</p>
+                    <a href="{{ route('admin.kamar.index', ['status' => 'perbaikan']) }}" class="btn btn-sm btn-outline-secondary stat-action">Lihat Kamar</a>
+                </div>
+                <span class="stat-icon"><i class="bi bi-tools" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-xl-3">
-        <div class="card border-0 shadow-sm bg-dark text-white h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--primary shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Total Kamar</h2>
-                <p class="display-6 fw-bold mb-2">{{ $totalKamar }}</p>
-                <a href="{{ route('admin.kamar.index') }}" class="btn btn-sm btn-light">Kelola Kamar</a>
+                <div class="stat-content">
+                    <h2 class="stat-label">Total Kamar</h2>
+                    <p class="stat-value">{{ $totalKamar }}</p>
+                    <a href="{{ route('admin.kamar.index') }}" class="btn btn-sm btn-outline-secondary stat-action">Kelola Kamar</a>
+                </div>
+                <span class="stat-icon"><i class="bi bi-buildings" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-</div>
-
-<div class="row g-3 mb-4">
-    <div class="col-sm-6 col-xl-3">
-        <div class="card border-0 shadow-sm bg-warning text-dark h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--accent shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Pengajuan Pending</h2>
-                <p class="display-6 fw-bold mb-2">{{ $pengajuanPending }}</p>
-                <a href="{{ route('admin.pengajuan.index', ['status' => 'pending']) }}" class="btn btn-sm btn-dark">Lihat Pengajuan</a>
+                <div class="stat-content">
+                    <h2 class="stat-label">Pengajuan Pending</h2>
+                    <p class="stat-value">{{ $pengajuanPending }}</p>
+                    <a href="{{ route('admin.pengajuan.index', ['status' => 'pending']) }}" class="btn btn-sm btn-outline-secondary stat-action">Lihat Pengajuan</a>
+                </div>
+                <span class="stat-icon"><i class="bi bi-hourglass-split" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-xl-3">
-        <div class="card border-0 shadow-sm bg-secondary text-white h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--accent shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Pembayaran Menunggu Verifikasi</h2>
-                <p class="display-6 fw-bold mb-2">{{ $menungguVerifikasi }}</p>
-                <a href="{{ route('admin.pembayaran.index', ['status' => 'menunggu_verifikasi']) }}" class="btn btn-sm btn-light">Verifikasi Pembayaran</a>
+                <div class="stat-content">
+                    <h2 class="stat-label">Pembayaran Menunggu Verifikasi</h2>
+                    <p class="stat-value">{{ $menungguVerifikasi }}</p>
+                    <a href="{{ route('admin.pembayaran.index', ['status' => 'menunggu_verifikasi']) }}" class="btn btn-sm btn-outline-secondary stat-action">Verifikasi Pembayaran</a>
+                </div>
+                <span class="stat-icon"><i class="bi bi-clock-history" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-xl-3">
-        <div class="card border-0 shadow-sm bg-success text-white h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--success shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Pemasukan Lunas Bulan Ini</h2>
-                <p class="h4 fw-bold mb-2">Rp {{ number_format($pemasukanLunasBulanIni, 0, ',', '.') }}</p>
-                <a href="{{ route('admin.pembayaran.index', ['status' => 'lunas']) }}" class="btn btn-sm btn-light">Lihat Pembayaran Lunas</a>
+                <div class="stat-content">
+                    <h2 class="stat-label">Pemasukan Lunas Bulan Ini</h2>
+                    <p class="stat-value stat-value-sm">Rp {{ number_format($pemasukanLunasBulanIni, 0, ',', '.') }}</p>
+                    <a href="{{ route('admin.pembayaran.index', ['status' => 'lunas']) }}" class="btn btn-sm btn-outline-secondary stat-action">Lihat Pembayaran Lunas</a>
+                </div>
+                <span class="stat-icon"><i class="bi bi-cash-coin" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-xl-3">
-        <div class="card border-0 shadow-sm bg-info text-dark h-100">
+    <div class="col">
+        <div class="card stat-card stat-card--primary shadow-sm h-100">
             <div class="card-body">
-                <h2 class="h6 card-title">Jumlah Pengguna</h2>
-                <p class="display-6 fw-bold mb-1">{{ $jumlahUser }}</p>
-                <p class="small mb-2">Penghuni: {{ $jumlahPenghuni }} &middot; Admin: {{ $jumlahUser - $jumlahPenghuni }}</p>
-                <a href="{{ route('admin.pengguna.index') }}" class="btn btn-sm btn-dark">Kelola Pengguna</a>
+                <div class="stat-content">
+                    <h2 class="stat-label">Jumlah Pengguna</h2>
+                    <p class="stat-value">{{ $jumlahUser }}</p>
+                    <p class="stat-meta mb-0">Penghuni: {{ $jumlahPenghuni }} &middot; Admin: {{ $jumlahUser - $jumlahPenghuni }}</p>
+                    <a href="{{ route('admin.pengguna.index') }}" class="btn btn-sm btn-outline-secondary stat-action">Kelola Pengguna</a>
+                </div>
+                <span class="stat-icon"><i class="bi bi-people" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
@@ -127,7 +148,7 @@
                             <td class="text-nowrap">Rp {{ number_format(($item->kamar->harga_bulanan ?? 0) * $item->durasi_bulan, 0, ',', '.') }}</td>
                             <td>@include('partials.status-pengajuan', ['status' => $item->status])</td>
                             <td class="text-end pe-3">
-                                <a href="{{ route('admin.pengajuan.show', $item->id) }}" class="btn btn-sm btn-info text-white">Detail</a>
+                                <a href="{{ route('admin.pengajuan.show', $item->id) }}" class="btn btn-sm btn-outline-primary">Detail</a>
                             </td>
                         </tr>
                     @empty
