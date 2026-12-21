@@ -11,13 +11,13 @@
     <div class="col-lg-8">
         <div class="card shadow-sm border-0">
             <div class="card-header bg-white py-3">
-                <h1 class="h5 fw-bold mb-0">Tambah Pembayaran Manual</h1>
+                <h1 class="h5 fw-bold text-dark mb-0">Tambah Pembayaran Manual</h1>
             </div>
             <div class="card-body">
                 @include('admin.pembayaran._form', [
                     'action' => route('admin.pembayaran.store'),
                     'method' => 'POST',
-                    'submitLabel' => 'Simpan Pembayaran',
+                    'submitLabel' => 'Simpan',
                     'pembayaran' => null,
                 ])
             </div>

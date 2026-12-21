@@ -88,8 +88,10 @@
         </div>
     </div>
 
-    <div class="d-flex gap-2 mt-4">
-        <button type="submit" class="btn btn-primary">{{ $submitLabel }}</button>
+    <div class="d-flex flex-wrap gap-2 mt-4">
+        <button type="submit" class="btn btn-primary">
+            <i class="bi bi-check-lg me-1" aria-hidden="true"></i>{{ $submitLabel ?? 'Simpan' }}
+        </button>
         <a href="{{ route('admin.pembayaran.index') }}" class="btn btn-outline-secondary">Batal</a>
     </div>
 </form>

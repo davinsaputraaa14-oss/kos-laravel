@@ -83,7 +83,12 @@
                             @enderror
                             <div class="form-text">Format JPG, JPEG, PNG, WEBP, atau PDF. Ukuran maksimal 2 MB.</div>
                         </div>
-                        <button type="submit" class="btn btn-primary">{{ $pembayaran->status === 'ditolak' ? 'Kirim Ulang Bukti Pembayaran' : 'Kirim Bukti Pembayaran' }}</button>
+                        <div class="d-flex flex-wrap gap-2 mt-4">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-check-lg me-1" aria-hidden="true"></i>Simpan
+                            </button>
+                            <a href="{{ route('user.pembayaran.index') }}" class="btn btn-outline-secondary">Batal</a>
+                        </div>
                     </form>
                 </div>
             </div>

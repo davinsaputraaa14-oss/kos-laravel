@@ -6,8 +6,8 @@
 <div class="row justify-content-center">
     <div class="col-md-9">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-primary text-white">
-                <h5 class="mb-0">Tambah Pengguna Baru</h5>
+            <div class="card-header bg-white py-3">
+                <h1 class="h5 fw-bold text-dark mb-0">Tambah Pengguna Baru</h1>
             </div>
             <div class="card-body">
                 @include('admin.pengguna._form')

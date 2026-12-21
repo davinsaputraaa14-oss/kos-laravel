@@ -3,85 +3,92 @@
 @section('title', 'Dashboard Penghuni')
 
 @section('content')
-<div class="d-flex justify-content-between align-items-center mb-4">
-    <h1 class="h3 fw-bold mb-0">Dashboard Penghuni</h1>
-    <span class="text-muted">Selamat datang, {{ auth()->user()->name }}!</span>
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+        <h1 class="h3 fw-bold mb-0">Dashboard Penghuni</h1>
+        <p class="text-muted mb-0">Selamat datang, {{ auth()->user()->name }}!</p>
+    </div>
+    <a href="{{ route('katalog.index') }}" class="btn btn-outline-primary">
+        <i class="bi bi-search me-1" aria-hidden="true"></i>Cari Kamar
+    </a>
 </div>
 
-<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 mb-4">
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
     <div class="col">
-        <div class="card stat-card stat-card--primary shadow-sm h-100">
+        <div class="card stat-card stat-card--primary h-100">
             <div class="card-body">
+                <span class="stat-icon"><i class="bi bi-files" aria-hidden="true"></i></span>
                 <div class="stat-content">
                     <h2 class="stat-label">Total Pengajuan</h2>
                     <p class="stat-value">{{ $stats['total'] }}</p>
                 </div>
-                <span class="stat-icon"><i class="bi bi-files" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
     <div class="col">
-        <div class="card stat-card stat-card--accent shadow-sm h-100">
+        <div class="card stat-card stat-card--accent h-100">
             <div class="card-body">
+                <span class="stat-icon"><i class="bi bi-hourglass-split" aria-hidden="true"></i></span>
                 <div class="stat-content">
                     <h2 class="stat-label">Pending</h2>
                     <p class="stat-value">{{ $stats['pending'] }}</p>
                 </div>
-                <span class="stat-icon"><i class="bi bi-hourglass-split" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
     <div class="col">
-        <div class="card stat-card stat-card--success shadow-sm h-100">
+        <div class="card stat-card stat-card--success h-100">
             <div class="card-body">
+                <span class="stat-icon"><i class="bi bi-check2-circle" aria-hidden="true"></i></span>
                 <div class="stat-content">
                     <h2 class="stat-label">Disetujui</h2>
                     <p class="stat-value">{{ $stats['disetujui'] }}</p>
                 </div>
-                <span class="stat-icon"><i class="bi bi-check2-circle" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
     <div class="col">
-        <div class="card stat-card stat-card--danger shadow-sm h-100">
+        <div class="card stat-card stat-card--danger h-100">
             <div class="card-body">
+                <span class="stat-icon"><i class="bi bi-x-circle" aria-hidden="true"></i></span>
                 <div class="stat-content">
                     <h2 class="stat-label">Ditolak / Dibatalkan</h2>
                     <p class="stat-value">{{ $stats['ditolak'] + $stats['dibatalkan'] }}</p>
                 </div>
-                <span class="stat-icon"><i class="bi bi-x-circle" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
     <div class="col">
-        <div class="card stat-card stat-card--muted shadow-sm h-100">
+        <div class="card stat-card stat-card--muted h-100">
             <div class="card-body">
+                <span class="stat-icon"><i class="bi bi-receipt" aria-hidden="true"></i></span>
                 <div class="stat-content">
                     <h2 class="stat-label">Tagihan Belum Dibayar</h2>
                     <p class="stat-value">{{ $jumlahBelumDibayar }}</p>
                 </div>
-                <span class="stat-icon"><i class="bi bi-receipt" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
     <div class="col">
-        <div class="card stat-card stat-card--accent shadow-sm h-100">
+        <div class="card stat-card stat-card--accent h-100">
             <div class="card-body">
+                <span class="stat-icon"><i class="bi bi-clock-history" aria-hidden="true"></i></span>
                 <div class="stat-content">
                     <h2 class="stat-label">Menunggu Verifikasi</h2>
                     <p class="stat-value">{{ $jumlahMenungguVerifikasi }}</p>
                 </div>
-                <span class="stat-icon"><i class="bi bi-clock-history" aria-hidden="true"></i></span>
             </div>
         </div>
     </div>
 </div>
 
-<div class="row">
-    <div class="col-lg-7 mb-4">
+<div class="row g-4">
+    <div class="col-lg-7">
         <div class="card shadow-sm border-0 h-100">
-            <div class="card-header bg-white d-flex justify-content-between align-items-center py-3">
-                <h2 class="h5 mb-0 fw-bold">Pengajuan Terbaru</h2>
+            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
+                <h2 class="h5 mb-0 fw-bold">
+                    <i class="bi bi-file-earmark-text text-primary me-1" aria-hidden="true"></i>Pengajuan Terbaru
+                </h2>
                 <a href="{{ route('user.pengajuan.index') }}" class="btn btn-sm btn-outline-primary">Lihat Semua</a>
             </div>
             <div class="card-body p-0">
@@ -114,7 +121,10 @@
                                 </tr>
                             @empty
                                 <tr>
-                                    <td colspan="6" class="text-center py-4 text-muted">Belum ada pengajuan sewa. <a href="{{ route('katalog.index') }}">Cari kamar sekarang</a></td>
+                                    <td colspan="6" class="text-center py-4 text-muted">
+                                        <i class="bi bi-inbox fs-4 d-block mb-1" aria-hidden="true"></i>
+                                        Belum ada pengajuan sewa. <a href="{{ route('katalog.index') }}">Cari kamar sekarang</a>
+                                    </td>
                                 </tr>
                             @endforelse
                         </tbody>
@@ -124,10 +134,12 @@
         </div>
     </div>
 
-    <div class="col-lg-5 mb-4">
+    <div class="col-lg-5">
         <div class="card shadow-sm border-0 h-100">
-            <div class="card-header bg-white d-flex justify-content-between align-items-center py-3">
-                <h2 class="h5 mb-0 fw-bold">Tagihan Belum Dibayar</h2>
+            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
+                <h2 class="h5 mb-0 fw-bold">
+                    <i class="bi bi-receipt text-primary me-1" aria-hidden="true"></i>Tagihan Belum Dibayar
+                </h2>
                 <a href="{{ route('user.pembayaran.index') }}" class="btn btn-sm btn-outline-primary">Lihat Semua</a>
             </div>
             <div class="card-body p-0">
@@ -155,7 +167,10 @@
                                 </tr>
                             @empty
                                 <tr>
-                                    <td colspan="5" class="text-center py-4 text-muted">Tidak ada tagihan yang perlu dibayar.</td>
+                                    <td colspan="5" class="text-center py-4 text-muted">
+                                        <i class="bi bi-check2-circle fs-4 d-block mb-1" aria-hidden="true"></i>
+                                        Tidak ada tagihan yang perlu dibayar.
+                                    </td>
                                 </tr>
                             @endforelse
                         </tbody>
