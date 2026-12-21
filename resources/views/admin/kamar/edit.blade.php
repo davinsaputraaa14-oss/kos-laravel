@@ -6,8 +6,8 @@
 <div class="row justify-content-center">
     <div class="col-md-8">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-white py-3">
-                <h1 class="h5 fw-bold text-dark mb-0">Edit Kamar: Kamar {{ $kamar->nomor_kamar }}</h1>
+            <div class="card-header py-3">
+                <h1 class="h5 fw-bold text-body mb-0">Edit Kamar: Kamar {{ $kamar->nomor_kamar }}</h1>
             </div>
             <div class="card-body">
                 <form action="{{ route('admin.kamar.update', $kamar->id) }}" method="POST" enctype="multipart/form-data">

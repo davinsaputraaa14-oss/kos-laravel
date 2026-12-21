@@ -26,7 +26,7 @@
 
     .katalog-subtitle {
         margin: 0;
-        color: #6b7280;
+        color: var(--muted);
         font-size: 0.94rem;
     }
 
@@ -37,13 +37,13 @@
     }
 
     .katalog-filter .form-label {
-        color: #475569;
+        color: var(--label-color);
         font-size: 0.82rem;
         font-weight: 500;
     }
 
     .katalog-count {
-        color: #6b7280;
+        color: var(--muted);
         font-size: 0.86rem;
     }
 
@@ -60,15 +60,15 @@
 
     .room-card:hover {
         transform: translateY(-4px);
-        border-color: rgba(15, 118, 110, 0.18);
-        box-shadow: 0 16px 34px rgba(15, 23, 42, 0.13) !important;
+        border-color: var(--primary-soft-border) !important;
+        box-shadow: var(--shadow-card-strong) !important;
     }
 
     .room-card-media {
         position: relative;
         height: 200px;
         overflow: hidden;
-        background: #e3efed;
+        background: var(--placeholder-media-bg);
     }
 
     .room-card-img {
@@ -90,8 +90,8 @@
         justify-content: center;
         width: 100%;
         height: 200px;
-        background: linear-gradient(135deg, #d3ebe7 0%, #eaf5f3 50%, #fdebc4 100%);
-        color: rgba(15, 118, 110, 0.55);
+        background: var(--placeholder-bg);
+        color: var(--placeholder-icon);
         font-size: 2.6rem;
         line-height: 1;
     }
@@ -110,7 +110,7 @@
         font-weight: 600;
         line-height: 1;
         letter-spacing: 0.02em;
-        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+        box-shadow: var(--shadow-badge);
     }
 
     .room-card-badge::before {
@@ -123,17 +123,17 @@
 
     .room-card-badge--tersedia {
         background: var(--primary);
-        color: #fff;
+        color: var(--on-primary);
     }
 
     .room-card-badge--terisi {
-        background: #6b7280;
-        color: #fff;
+        background: var(--badge-terisi-bg);
+        color: var(--badge-terisi-text);
     }
 
     .room-card-badge--perbaikan {
         background: var(--accent);
-        color: #3b2500;
+        color: var(--on-accent);
     }
 
     .room-card .card-body {
@@ -172,7 +172,7 @@
     }
 
     .room-card-price span {
-        color: #6b7280;
+        color: var(--muted);
         font-size: 0.82rem;
         font-weight: 500;
         letter-spacing: 0;
@@ -188,9 +188,9 @@
         flex-direction: column;
         align-items: center;
         padding: 3rem 1.25rem;
-        border: 1px dashed rgba(15, 118, 110, 0.25);
+        border: 1px dashed var(--primary-soft-border);
         border-radius: 14px;
-        background: #fff;
+        background: var(--surface);
         text-align: center;
     }
 

@@ -10,7 +10,7 @@
 <div class="row justify-content-center">
     <div class="col-md-8">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+            <div class="card-header py-3 d-flex justify-content-between align-items-center">
                 <h4 class="mb-0 fw-bold">Detail Pengajuan Sewa</h4>
                 <div>
                     @if($pengajuan->status == 'pending')

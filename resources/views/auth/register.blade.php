@@ -21,7 +21,7 @@
                     <div class="mb-3">
                         <label for="name" class="form-label fw-bold">Nama Lengkap</label>
                         <div class="input-group has-validation">
-                            <span class="input-group-text" style="background-color: var(--bg); border-color: #dbe3e1; color: var(--primary);">
+                            <span class="input-group-text">
                                 <i class="bi bi-person-badge" aria-hidden="true"></i>
                             </span>
                             <input type="text" class="form-control @error('name') is-invalid @enderror" id="name" name="name" value="{{ old('name') }}" required autofocus>
@@ -34,7 +34,7 @@
                     <div class="mb-3">
                         <label for="username" class="form-label fw-bold">Username</label>
                         <div class="input-group has-validation">
-                            <span class="input-group-text" style="background-color: var(--bg); border-color: #dbe3e1; color: var(--primary);">
+                            <span class="input-group-text">
                                 <i class="bi bi-person" aria-hidden="true"></i>
                             </span>
                             <input type="text" class="form-control @error('username') is-invalid @enderror" id="username" name="username" value="{{ old('username') }}" required>
@@ -47,7 +47,7 @@
                     <div class="mb-3">
                         <label for="email" class="form-label fw-bold">Email</label>
                         <div class="input-group has-validation">
-                            <span class="input-group-text" style="background-color: var(--bg); border-color: #dbe3e1; color: var(--primary);">
+                            <span class="input-group-text">
                                 <i class="bi bi-envelope" aria-hidden="true"></i>
                             </span>
                             <input type="email" class="form-control @error('email') is-invalid @enderror" id="email" name="email" value="{{ old('email') }}" required>
@@ -60,7 +60,7 @@
                     <div class="mb-3">
                         <label for="password" class="form-label fw-bold">Password</label>
                         <div class="input-group has-validation">
-                            <span class="input-group-text" style="background-color: var(--bg); border-color: #dbe3e1; color: var(--primary);">
+                            <span class="input-group-text">
                                 <i class="bi bi-lock" aria-hidden="true"></i>
                             </span>
                             <input type="password" class="form-control @error('password') is-invalid @enderror" id="password" name="password" required>
@@ -73,7 +73,7 @@
                     <div class="mb-3">
                         <label for="password_confirmation" class="form-label fw-bold">Konfirmasi Password</label>
                         <div class="input-group">
-                            <span class="input-group-text" style="background-color: var(--bg); border-color: #dbe3e1; color: var(--primary);">
+                            <span class="input-group-text">
                                 <i class="bi bi-lock-fill" aria-hidden="true"></i>
                             </span>
                             <input type="password" class="form-control" id="password_confirmation" name="password_confirmation" required>
@@ -83,7 +83,7 @@
                     <div class="mb-3">
                         <label for="no_hp" class="form-label fw-bold">No. HP (Opsional)</label>
                         <div class="input-group has-validation">
-                            <span class="input-group-text" style="background-color: var(--bg); border-color: #dbe3e1; color: var(--primary);">
+                            <span class="input-group-text">
                                 <i class="bi bi-telephone" aria-hidden="true"></i>
                             </span>
                             <input type="text" class="form-control @error('no_hp') is-invalid @enderror" id="no_hp" name="no_hp" value="{{ old('no_hp') }}">

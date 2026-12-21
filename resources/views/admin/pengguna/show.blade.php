@@ -6,7 +6,7 @@
 <div class="row justify-content-center">
     <div class="col-lg-10">
         <div class="card shadow-sm border-0 mb-4">
-            <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+            <div class="card-header py-3 d-flex justify-content-between align-items-center">
                 <h5 class="fw-bold mb-0">Detail Pengguna</h5>
                 @if($pengguna->role === 'admin')
                     <span class="badge bg-primary bg-opacity-10 text-primary">Admin</span>
@@ -54,7 +54,7 @@
         </div>
 
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-white py-3">
+            <div class="card-header py-3">
                 <h2 class="h5 mb-0 fw-bold">Pengajuan Sewa Pengguna ({{ $pengguna->pengajuans->count() }})</h2>
             </div>
             <div class="card-body p-0">

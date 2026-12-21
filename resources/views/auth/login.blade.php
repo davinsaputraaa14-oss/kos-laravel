@@ -21,7 +21,7 @@
                     <div class="mb-3">
                         <label for="username" class="form-label fw-bold">Username</label>
                         <div class="input-group has-validation">
-                            <span class="input-group-text" style="background-color: var(--bg); border-color: #dbe3e1; color: var(--primary);">
+                            <span class="input-group-text">
                                 <i class="bi bi-person" aria-hidden="true"></i>
                             </span>
                             <input type="text" class="form-control @error('username') is-invalid @enderror" id="username" name="username" value="{{ old('username') }}" required autofocus>
@@ -34,7 +34,7 @@
                     <div class="mb-3">
                         <label for="password" class="form-label fw-bold">Password</label>
                         <div class="input-group has-validation">
-                            <span class="input-group-text" style="background-color: var(--bg); border-color: #dbe3e1; color: var(--primary);">
+                            <span class="input-group-text">
                                 <i class="bi bi-lock" aria-hidden="true"></i>
                             </span>
                             <input type="password" class="form-control @error('password') is-invalid @enderror" id="password" name="password" required>

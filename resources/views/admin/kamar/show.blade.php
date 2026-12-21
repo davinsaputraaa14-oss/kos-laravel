@@ -13,7 +13,7 @@
             @if($kamar->foto)
                 <img src="{{ asset('storage/' . $kamar->foto) }}" class="card-img-top rounded-top" alt="Kamar {{ $kamar->nomor_kamar }}" style="height: 250px; object-fit: cover;">
             @else
-                <div class="bg-light text-secondary d-flex align-items-center justify-content-center rounded-top" style="height: 250px;">
+                <div class="bg-body-tertiary text-secondary d-flex align-items-center justify-content-center rounded-top" style="height: 250px;">
                     <span>Tidak ada foto</span>
                 </div>
             @endif
@@ -40,7 +40,7 @@
 
     <div class="col-md-7">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-white py-3">
+            <div class="card-header py-3">
                 <h5 class="fw-bold mb-0">Riwayat Pengajuan Kamar Ini</h5>
             </div>
             <div class="card-body p-0">

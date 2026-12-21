@@ -4,6 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Manajemen Kos-kosan')</title>
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-bs-theme', t);
+        })();
+    </script>
     <!-- Google Fonts: Poppins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +26,7 @@
 <body class="d-flex flex-column min-vh-100">
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white app-navbar sticky-top">
+    <nav class="navbar navbar-expand-lg app-navbar sticky-top">
         <div class="container">
             <a class="navbar-brand fw-bold" href="{{ url('/') }}">
                 <i class="bi bi-house-heart brand-icon" aria-hidden="true"></i>
@@ -72,7 +80,12 @@
                         @endif
                     @endguest
                 </ul>
-                <ul class="navbar-nav ms-auto">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item me-lg-2 my-1 my-lg-0">
+                        <button id="themeToggle" class="btn btn-sm theme-toggle-btn" type="button" aria-label="Ganti tema">
+                            <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+                        </button>
+                    </li>
                     @guest
                         <li class="nav-item">
                             <a class="nav-link" href="{{ route('login') }}">Login</a>
@@ -137,5 +150,35 @@
 
     <!-- Bootstrap 5 JS Bundle CDN -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script>
+        (function () {
+            var btn = document.getElementById('themeToggle');
+            if (!btn) return;
+            var icon = btn.querySelector('i');
+
+            function updateIcon(theme) {
+                if (!icon) return;
+                if (theme === 'dark') {
+                    icon.classList.remove('bi-moon-stars-fill');
+                    icon.classList.add('bi-sun-fill');
+                    btn.setAttribute('title', 'Ganti ke tema terang');
+                } else {
+                    icon.classList.remove('bi-sun-fill');
+                    icon.classList.add('bi-moon-stars-fill');
+                    btn.setAttribute('title', 'Ganti ke tema gelap');
+                }
+            }
+
+            updateIcon(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+            btn.addEventListener('click', function () {
+                var current = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'dark' : 'light';
+                var next = current === 'dark' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-bs-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+                updateIcon(next);
+            });
+        })();
+    </script>
 </body>
 </html>

@@ -14,7 +14,7 @@
 <div class="row justify-content-center">
     <div class="col-lg-8">
         <div class="card shadow-sm border-0 mb-4">
-            <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+            <div class="card-header py-3 d-flex justify-content-between align-items-center">
                 <h2 class="h5 fw-bold mb-0">Detail Tagihan Pembayaran</h2>
                 @include('partials.status-pembayaran', ['status' => $pembayaran->status])
             </div>
@@ -59,7 +59,7 @@
 
         @if(in_array($pembayaran->status, ['belum_bayar', 'ditolak'], true))
             <div class="card shadow-sm border-0" id="upload-bukti">
-                <div class="card-header bg-white py-3">
+                <div class="card-header py-3">
                     <h2 class="h5 fw-bold mb-0">{{ $pembayaran->status === 'ditolak' ? 'Upload Ulang Bukti Pembayaran' : 'Upload Bukti Pembayaran' }}</h2>
                 </div>
                 <div class="card-body">

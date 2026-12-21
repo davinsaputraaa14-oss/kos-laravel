@@ -14,7 +14,7 @@
 <div class="row justify-content-center">
     <div class="col-lg-9">
         <div class="card shadow-sm border-0 mb-4">
-            <div class="card-header bg-white py-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div class="card-header py-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
                 <h2 class="h5 fw-bold mb-0">Detail Pembayaran</h2>
                 @include('partials.status-pembayaran', ['status' => $pembayaran->status])
             </div>
@@ -81,7 +81,7 @@
                     </div>
                 @endif
             </div>
-            <div class="card-footer bg-white py-3">
+            <div class="card-footer py-3">
                 <a href="{{ route('admin.pembayaran.edit', $pembayaran->id) }}" class="btn btn-outline-primary">Edit Pembayaran</a>
                 <form action="{{ route('admin.pembayaran.destroy', $pembayaran->id) }}" method="POST" class="d-inline" onsubmit="return confirm('Apakah Anda yakin ingin menghapus data pembayaran ini?');">
                     @csrf

@@ -10,8 +10,8 @@
 <div class="row justify-content-center">
     <div class="col-lg-8">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-white py-3">
-                <h1 class="h5 fw-bold text-dark mb-0">Tambah Pembayaran Manual</h1>
+            <div class="card-header py-3">
+                <h1 class="h5 fw-bold text-body mb-0">Tambah Pembayaran Manual</h1>
             </div>
             <div class="card-body">
                 @include('admin.pembayaran._form', [

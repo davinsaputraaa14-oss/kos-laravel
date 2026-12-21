@@ -7,7 +7,7 @@
     <div class="col-lg-10">
         <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
             <div>
-                <h1 class="h3 fw-bold text-dark mb-0">Profil Saya</h1>
+                <h1 class="h3 fw-bold text-body mb-0">Profil Saya</h1>
                 <p class="text-muted mb-0">Perbarui informasi akun dan password Anda.</p>
             </div>
         </div>
@@ -81,7 +81,7 @@
 
             <div class="col-lg-5">
                 <div class="card shadow-sm border-0 h-100">
-                    <div class="card-header bg-warning bg-opacity-10 text-dark">
+                    <div class="card-header bg-warning bg-opacity-10 text-body">
                         <h5 class="mb-0">Ganti Password</h5>
                     </div>
                     <div class="card-body">

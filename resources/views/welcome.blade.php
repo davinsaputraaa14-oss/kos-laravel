@@ -28,8 +28,8 @@
         margin-right: calc(50% - 50vw);
         margin-left: calc(50% - 50vw);
         padding: 4.5rem 0 6.5rem;
-        background: linear-gradient(135deg, #0f766e 0%, #115e59 52%, #0a4743 100%);
-        color: #fff;
+        background: var(--hero-bg);
+        color: var(--hero-title-text);
         overflow: hidden;
         isolation: isolate;
     }
@@ -43,7 +43,7 @@
         width: 460px;
         height: 460px;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(245, 158, 11, 0.3) 0%, rgba(245, 158, 11, 0) 68%);
+        background: radial-gradient(circle, var(--hero-glow-accent) 0%, transparent 68%);
     }
 
     .home-hero::after {
@@ -55,7 +55,7 @@
         width: 430px;
         height: 430px;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 68%);
+        background: radial-gradient(circle, var(--hero-glow-soft) 0%, transparent 68%);
     }
 
     .home-hero-eyebrow {
@@ -64,10 +64,10 @@
         gap: 0.45rem;
         margin-bottom: 1.1rem;
         padding: 0.4rem 0.85rem;
-        border: 1px solid rgba(255, 255, 255, 0.2);
+        border: 1px solid var(--hero-eyebrow-border);
         border-radius: 999px;
-        background: rgba(255, 255, 255, 0.12);
-        color: #ccfbf1;
+        background: var(--hero-eyebrow-bg);
+        color: var(--hero-eyebrow-text);
         font-size: 0.75rem;
         font-weight: 600;
         letter-spacing: 0.06em;
@@ -75,14 +75,14 @@
     }
 
     .home-hero-eyebrow .bi {
-        color: #fcd34d;
+        color: var(--hero-highlight-text);
         font-size: 0.95rem;
         line-height: 1;
     }
 
     .home-hero-title {
         margin: 0 0 1rem;
-        color: #fff;
+        color: var(--hero-title-text);
         font-size: clamp(2.1rem, 4.8vw, 3.4rem);
         font-weight: 700;
         line-height: 1.14;
@@ -90,13 +90,13 @@
     }
 
     .home-hero-title span {
-        color: #fcd34d;
+        color: var(--hero-highlight-text);
     }
 
     .home-hero-subtitle {
         max-width: 560px;
         margin: 0;
-        color: rgba(255, 255, 255, 0.85);
+        color: var(--hero-subtitle-text);
         font-size: clamp(0.96rem, 1.3vw, 1.08rem);
         line-height: 1.7;
     }
@@ -117,31 +117,31 @@
     }
 
     .home-hero-btn-light {
-        border: 1px solid #fff;
-        background: #fff;
-        color: var(--primary-dark);
-        box-shadow: 0 10px 24px rgba(4, 32, 30, 0.25);
+        border: 1px solid var(--hero-btn-light-bg);
+        background: var(--hero-btn-light-bg);
+        color: var(--hero-btn-light-text);
+        box-shadow: var(--hero-btn-shadow);
     }
 
     .home-hero-btn-light:hover,
     .home-hero-btn-light:focus {
-        border-color: #f0fdfa;
-        background: #f0fdfa;
-        color: var(--primary-dark);
-        box-shadow: 0 14px 28px rgba(4, 32, 30, 0.3);
+        border-color: var(--hero-btn-light-hover);
+        background: var(--hero-btn-light-hover);
+        color: var(--hero-btn-light-text);
+        box-shadow: var(--hero-btn-shadow-hover);
     }
 
     .home-hero-btn-ghost {
-        border: 1px solid rgba(255, 255, 255, 0.6);
-        background: rgba(255, 255, 255, 0.08);
-        color: #fff;
+        border: 1px solid var(--hero-btn-ghost-border);
+        background: var(--hero-btn-ghost-bg);
+        color: var(--hero-btn-ghost-text);
     }
 
     .home-hero-btn-ghost:hover,
     .home-hero-btn-ghost:focus {
-        border-color: #fff;
-        background: rgba(255, 255, 255, 0.18);
-        color: #fff;
+        border-color: var(--hero-btn-ghost-text);
+        background: var(--hero-btn-ghost-hover);
+        color: var(--hero-btn-ghost-text);
     }
 
     /* Keunggulan */
@@ -157,16 +157,16 @@
         gap: 1rem;
         height: 100%;
         padding: 1.4rem 1.35rem;
-        border: 1px solid var(--border-soft);
+        border: 1px solid var(--border);
         border-radius: 14px;
-        background: #fff;
+        background: var(--surface);
         box-shadow: var(--shadow-soft);
-        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
     }
 
     .home-feature:hover {
         transform: translateY(-3px);
-        border-color: rgba(15, 118, 110, 0.18);
+        border-color: var(--primary-soft-border);
         box-shadow: var(--shadow-hover);
     }
 
@@ -194,7 +194,7 @@
 
     .home-feature-text {
         margin: 0;
-        color: #6b7280;
+        color: var(--muted);
         font-size: 0.86rem;
         line-height: 1.6;
     }
@@ -235,7 +235,7 @@
 
     .home-section-desc {
         margin: 0.55rem 0 0;
-        color: #6b7280;
+        color: var(--muted);
         font-size: 0.92rem;
     }
 
@@ -247,15 +247,15 @@
 
     .room-card:hover {
         transform: translateY(-4px);
-        border-color: rgba(15, 118, 110, 0.18);
-        box-shadow: 0 16px 34px rgba(15, 23, 42, 0.13) !important;
+        border-color: var(--primary-soft-border) !important;
+        box-shadow: var(--shadow-card-strong) !important;
     }
 
     .room-card-media {
         position: relative;
         height: 200px;
         overflow: hidden;
-        background: #e3efed;
+        background: var(--placeholder-media-bg);
     }
 
     .room-card-img {
@@ -277,8 +277,8 @@
         justify-content: center;
         width: 100%;
         height: 200px;
-        background: linear-gradient(135deg, #d3ebe7 0%, #eaf5f3 50%, #fdebc4 100%);
-        color: rgba(15, 118, 110, 0.55);
+        background: var(--placeholder-bg);
+        color: var(--placeholder-icon);
         font-size: 2.6rem;
         line-height: 1;
     }
@@ -297,7 +297,7 @@
         font-weight: 600;
         line-height: 1;
         letter-spacing: 0.02em;
-        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+        box-shadow: var(--shadow-badge);
     }
 
     .room-card-badge::before {
@@ -310,17 +310,17 @@
 
     .room-card-badge--tersedia {
         background: var(--primary);
-        color: #fff;
+        color: var(--on-primary);
     }
 
     .room-card-badge--terisi {
-        background: #6b7280;
-        color: #fff;
+        background: var(--badge-terisi-bg);
+        color: var(--badge-terisi-text);
     }
 
     .room-card-badge--perbaikan {
         background: var(--accent);
-        color: #3b2500;
+        color: var(--on-accent);
     }
 
     .room-card .card-body {
@@ -359,7 +359,7 @@
     }
 
     .room-card-price span {
-        color: #6b7280;
+        color: var(--muted);
         font-size: 0.82rem;
         font-weight: 500;
         letter-spacing: 0;
@@ -375,9 +375,9 @@
         flex-direction: column;
         align-items: center;
         padding: 3rem 1.25rem;
-        border: 1px dashed rgba(15, 118, 110, 0.25);
+        border: 1px dashed var(--primary-soft-border);
         border-radius: 14px;
-        background: #fff;
+        background: var(--surface);
         text-align: center;
     }
 

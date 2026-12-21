@@ -48,7 +48,7 @@
                     </div>
 
                     <div class="mb-4">
-                        <div class="p-3 bg-light rounded">
+                        <div class="p-3 bg-body-tertiary rounded">
                             <span class="text-muted">Perkiraan Total Biaya:</span>
                             <h3 class="text-primary fw-bold mb-0" id="total_biaya">Rp {{ number_format($kamar->harga_bulanan, 0, ',', '.') }}</h3>
                         </div>

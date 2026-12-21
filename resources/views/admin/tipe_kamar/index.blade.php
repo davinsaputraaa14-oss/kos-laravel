@@ -5,7 +5,7 @@
 @section('content')
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
     <div>
-        <h1 class="h3 fw-bold text-dark mb-0">Kelola Tipe Kamar</h1>
+        <h1 class="h3 fw-bold text-body mb-0">Kelola Tipe Kamar</h1>
         <p class="text-muted mb-0">Atur tipe kamar beserta deskripsinya.</p>
     </div>
     <a href="{{ route('admin.tipe-kamar.create') }}" class="btn btn-primary">

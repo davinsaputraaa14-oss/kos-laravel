@@ -85,7 +85,7 @@
 <div class="row g-4">
     <div class="col-lg-7">
         <div class="card shadow-sm border-0 h-100">
-            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
+            <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
                 <h2 class="h5 mb-0 fw-bold">
                     <i class="bi bi-file-earmark-text text-primary me-1" aria-hidden="true"></i>Pengajuan Terbaru
                 </h2>
@@ -136,7 +136,7 @@
 
     <div class="col-lg-5">
         <div class="card shadow-sm border-0 h-100">
-            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
+            <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
                 <h2 class="h5 mb-0 fw-bold">
                     <i class="bi bi-receipt text-primary me-1" aria-hidden="true"></i>Tagihan Belum Dibayar
                 </h2>

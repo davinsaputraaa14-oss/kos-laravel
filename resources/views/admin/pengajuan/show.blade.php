@@ -10,7 +10,7 @@
 <div class="row g-4">
     <div class="col-lg-7">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+            <div class="card-header py-3 d-flex justify-content-between align-items-center">
                 <h2 class="h5 fw-bold mb-0">Detail Pengajuan Sewa</h2>
                 @include('partials.status-pengajuan', ['status' => $pengajuan->status])
             </div>
@@ -81,7 +81,7 @@
 
     <div class="col-lg-5">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-white py-3">
+            <div class="card-header py-3">
                 <h2 class="h5 fw-bold mb-0">Tagihan Pembayaran</h2>
             </div>
             <div class="card-body p-0">
@@ -113,7 +113,7 @@
                 </div>
             </div>
             @if($pengajuan->pembayarans->isNotEmpty())
-                <div class="card-footer bg-white">
+                <div class="card-footer">
                     <a href="{{ route('admin.pembayaran.index', ['search' => $pengajuan->user->name ?? '']) }}" class="btn btn-sm btn-outline-primary">Lihat Semua Pembayaran</a>
                 </div>
             @endif

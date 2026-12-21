@@ -5,7 +5,7 @@
 @section('content')
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
     <div>
-        <h1 class="h3 fw-bold text-dark mb-0">Kelola Pembayaran</h1>
+        <h1 class="h3 fw-bold text-body mb-0">Kelola Pembayaran</h1>
         <p class="text-muted mb-0">Verifikasi bukti transfer dan kelola tagihan pembayaran penghuni.</p>
     </div>
     <a href="{{ route('admin.pembayaran.create') }}" class="btn btn-primary">

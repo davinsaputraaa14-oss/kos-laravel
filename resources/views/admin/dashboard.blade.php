@@ -5,7 +5,7 @@
 @section('content')
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
     <div>
-        <h1 class="h3 fw-bold text-dark mb-0">Dashboard Admin</h1>
+        <h1 class="h3 fw-bold text-body mb-0">Dashboard Admin</h1>
         <p class="text-muted mb-0">Selamat datang, {{ Auth::user()->name }}. Berikut ringkasan kos-kosan Anda.</p>
     </div>
     <a href="{{ route('admin.pengajuan.index') }}" class="btn btn-outline-primary">
@@ -114,7 +114,7 @@
 </div>
 
 <div class="card shadow-sm border-0">
-    <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
+    <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
         <h2 class="h5 mb-0 fw-bold">
             <i class="bi bi-hourglass-split text-primary me-1" aria-hidden="true"></i>Pengajuan Pending Terbaru
         </h2>

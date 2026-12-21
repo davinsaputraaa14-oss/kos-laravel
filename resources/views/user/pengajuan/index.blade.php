@@ -5,7 +5,7 @@
 @section('content')
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
     <div>
-        <h1 class="h3 fw-bold text-dark mb-0">Daftar Pengajuan Sewa Saya</h1>
+        <h1 class="h3 fw-bold text-body mb-0">Daftar Pengajuan Sewa Saya</h1>
         <p class="text-muted mb-0">Pantau status pengajuan sewa kamar Anda.</p>
     </div>
     <a href="{{ route('katalog.index') }}" class="btn btn-primary">
